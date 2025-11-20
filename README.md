@@ -112,25 +112,6 @@ SOLTRADE AI implements **strict security measures**:
 
 ---
 
-## 📈 **Roadmap**  
-
-🚀 **Phase 1**:  
-✅ AI-powered trading execution  
-✅ Multi-DEX liquidity integration  
-✅ On-chain trading analytics  
-
-🔜 **Phase 2**:  
-🔹 Community-driven governance via AI  
-🔹 Smart Liquidity Provision & Pool Management  
-🔹 Expansion to cross-chain trading  
-
-💎 **Phase 3**:  
-🔸 Fully Autonomous DeFi Agent  
-🔸 AI-Trained Trading Strategies  
-🔸 Decentralized Trading Bot Marketplace  
-
----
-
 ## 📩 **Get Involved**  
 
 💬 **Join the community**: Connect with fellow traders, AI researchers, and developers.  
@@ -145,6 +126,3 @@ SOLTRADE AI is an **experimental AI agent**. While it leverages **advanced AI an
 🚀 **Trade Smarter. Automate Better. AI First.**  
 
 ---
-
-**🔗 Connect with Us**  
-- **Telegram**: [Community Chat](https://t.me/g0drlc)  
